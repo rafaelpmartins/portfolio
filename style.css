@@ -350,20 +350,6 @@ body {
     font-weight: bold;
 }
 
-/* LINKS */
-
-.projeto-card a {
-    color: var(--principal);
-    font-weight: bold;
-    text-decoration: none;
-    align-self: flex-start;
-}
-
-.projeto-card a:hover {
-    color: var(--destaque);
-    text-decoration: underline;
-}
-
 /* RESPONSIVIDADE */
 
 @media (max-width: 1000px) {
@@ -382,6 +368,64 @@ body {
     }
 }
 
+/* AÇÕES DOS PROJETOS */
+
+.projeto-card .projeto-acoes {
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-acao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 11px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    line-height: 1;
+    transition: background-color 0.25s ease, transform 0.25s ease, color 0.25s ease;
+}
+
+.btn-acao-primario {
+    background-color: var(--lilas);
+    color: var(--principal);
+}
+
+.btn-acao-primario:hover {
+    background-color: #dcd0ec;
+    transform: translateY(-2px);
+}
+
+.btn-acao-secundario {
+    background-color: var(--principal);
+    color: var(--branco);
+}
+
+.btn-acao-secundario:hover {
+    background-color: var(--destaque);
+    transform: translateY(-2px);
+}
+
+.icone-acao {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.seta-acao {
+    font-size: 14px;
+    transition: transform 0.25s ease;
+}
+
+.btn-acao:hover .seta-acao {
+    transform: translate(2px, -2px);
+}
 
 /* CONTATO */
 
@@ -645,6 +689,12 @@ html {
     /* Animação da fotografia */
     .moldura-foto img {
         animation: none;
+    }
+
+    .btn-acao-primario:hover,
+    .btn-acao-secundario:hover,
+    .btn-acao:hover .seta-acao {
+        transform: none;
     }
 
 }
